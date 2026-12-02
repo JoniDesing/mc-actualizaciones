@@ -22,7 +22,14 @@ html,body{margin:0;height:100%;background:#F5F2F3;font-family:system-ui,-apple-s
  <p id="msj">Cargando tu diseño en 3D…</p>
 </div>
 <script>
-(async () => {
+/* (02/12/2026) Joni: «cambiar la página de GitHub en la que enviamos los diseños en los QR por
+   alguna de MARMOLCOR». Los QR ya impresos siguen llegando acá: los mandamos a la web nueva
+   con el mismo código. */
+location.replace('https://marmolcor.pages.dev/3d/' + location.search + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://marmolcor.pages.dev/3d/"></noscript>
+<script>
+(async () => { if (true) return;
   const URL_BASE = 'https://ddvrhrmcswmtovawsjig.supabase.co';
   const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRkdnJocm1jc3dtdG92YXdzamlnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzE2MTM3OTEsImV4cCI6MjA4NzE4OTc5MX0.SE1BVfldrVeapDzguHUamFNrl4-SCbq_Nah1MplakSE';
   const msj = (t) => { document.getElementById('msj').textContent = t; document.getElementById('rueda').hidden = true; };
