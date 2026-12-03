@@ -1,0 +1,134 @@
+{
+ "version": "2.90.6",
+ "fecha": "2026-12-03",
+ "archivo": "MC-Tablet-2.90.6.apk",
+ "tam": 13789967,
+ "sha256": "b12693a9540a8475ffd636bd548500112a9bc2cbad672be80b3069308a4fbca3",
+ "novedades": [
+  {
+   "version": "2.90.6",
+   "titulo": "«Repetidos» ya no marca las copias",
+   "texto": ""
+  },
+  {
+   "version": "2.90.5",
+   "titulo": "La baulera se imanta arriba del placard y del vestidor",
+   "texto": ""
+  },
+  {
+   "version": "2.90.4",
+   "titulo": "Sin cubiertero en placares y vestidores",
+   "texto": ""
+  },
+  {
+   "version": "2.90.3",
+   "titulo": "Fuera pegar de Excel, importar archivo y escribir a mano",
+   "texto": ""
+  },
+  {
+   "version": "2.90.2",
+   "titulo": "Fuera «Foto render»",
+   "texto": ""
+  },
+  {
+   "version": "2.90.1",
+   "titulo": "Fuera «Mostrar al cliente»",
+   "texto": ""
+  },
+  {
+   "version": "2.90.0",
+   "titulo": "«Enviar 3D»: el link del diseño sin hacer el presupuesto",
+   "texto": ""
+  },
+  {
+   "version": "2.89.3",
+   "titulo": "Cajones de placares y vestidores bien puestos en el plano 3D",
+   "texto": ""
+  },
+  {
+   "version": "2.89.2",
+   "titulo": "Arreglos: hoja con espejo que se corre entera y cajones con gola sin manija",
+   "texto": ""
+  },
+  {
+   "version": "2.89.1",
+   "titulo": "Los QR del 3D van a la web de MARMOLCOR",
+   "texto": ""
+  },
+  {
+   "version": "2.89.0",
+   "titulo": "Planos de mesada: cota completa en la L y cotas del 3D por atrás",
+   "texto": ""
+  },
+  {
+   "version": "2.88.0",
+   "titulo": "Puertas corredizas con espejo (perfil T18V)",
+   "texto": ""
+  },
+  {
+   "version": "2.87.4",
+   "titulo": "Plano de mesada: la X justo sobre la línea del borde pulido",
+   "texto": ""
+  },
+  {
+   "version": "2.87.3",
+   "titulo": "Plano de mesada: una sola X por borde pulido y sin letras; la cocina no se mete en la banquina de material",
+   "texto": ""
+  },
+  {
+   "version": "2.87.2",
+   "titulo": "Plano de mesada: los pulidos con X, menos margen arriba y el cliente a la altura del logo",
+   "texto": ""
+  },
+  {
+   "version": "2.87.1",
+   "titulo": "El cerámico ya no tapa lo marcado",
+   "texto": ""
+  },
+  {
+   "version": "2.87.0",
+   "titulo": "Mesadas: la bacha con las flechas, el material para toda la mesada y la piedra transparente al mover la bacha",
+   "texto": ""
+  },
+  {
+   "version": "2.86.6",
+   "titulo": "Plano de mesada: el nombre del cliente arriba, al centro",
+   "texto": ""
+  },
+  {
+   "version": "2.86.5",
+   "titulo": "Punteras MC/MJ siempre que va el perfil",
+   "texto": ""
+  },
+  {
+   "version": "2.86.4",
+   "titulo": "Los lisos sin rayas blancas en el 3D",
+   "texto": ""
+  },
+  {
+   "version": "2.86.3",
+   "titulo": "Ventana del mueble más limpia: sin placas, sin resumen y sin el cuadro del cuadrante",
+   "texto": ""
+  },
+  {
+   "version": "2.86.2",
+   "titulo": "Banquinas más chicas: desde 70 mm",
+   "texto": ""
+  },
+  {
+   "version": "2.86.1",
+   "titulo": "Suprimir borra lo elegido en los editores a medida",
+   "texto": ""
+  },
+  {
+   "version": "2.86.0",
+   "titulo": "«Espacio 18» en los muebles a medida, placares y vestidores",
+   "texto": ""
+  },
+  {
+   "version": "2.85.8",
+   "titulo": "Arreglo: en la ventana del mueble, los botones de arriba se cortaban",
+   "texto": ""
+  }
+ ]
+}
