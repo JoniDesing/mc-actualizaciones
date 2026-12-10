@@ -1,0 +1,134 @@
+{
+ "version": "2.96.0",
+ "fecha": "2026-12-10",
+ "archivo": "MC-Tablet-2.96.0.apk",
+ "tam": 13802255,
+ "sha256": "9243e076d99815665d369c6084e2a823c54808fe2c6e4acd8a9f5714fbb4cab4",
+ "novedades": [
+  {
+   "version": "2.96.0",
+   "titulo": "Puertas en el vestidor (de abrir, basculantes y rebatibles)",
+   "texto": ""
+  },
+  {
+   "version": "2.95.4",
+   "titulo": "Tablet: la actualización sola ya no se corta («read error ssl»)",
+   "texto": ""
+  },
+  {
+   "version": "2.95.3",
+   "titulo": "Vanitory: elegir pistones y puerta que abre para abajo",
+   "texto": ""
+  },
+  {
+   "version": "2.95.2",
+   "titulo": "Vanitory con gola: el cajón ya no roza",
+   "texto": ""
+  },
+  {
+   "version": "2.95.1",
+   "titulo": "Vanitory con gola: el frente de arriba ya no sale más chico",
+   "texto": ""
+  },
+  {
+   "version": "2.95.0",
+   "titulo": "Vanitory a medida, con gola y con tirador",
+   "texto": ""
+  },
+  {
+   "version": "2.94.0",
+   "titulo": "Esquinero en L: el travesaño largo pasa al ala A",
+   "texto": ""
+  },
+  {
+   "version": "2.93.0",
+   "titulo": "Bisagras y correderas que se ven como las de verdad",
+   "texto": ""
+  },
+  {
+   "version": "2.92.6",
+   "titulo": "Pasar un mueble a otra pared con el click derecho",
+   "texto": ""
+  },
+  {
+   "version": "2.92.5",
+   "titulo": "El puntero para estirar el esquinero, igual que en los demás",
+   "texto": ""
+  },
+  {
+   "version": "2.92.4",
+   "titulo": "Las manijas de los esquineros, al frente",
+   "texto": ""
+  },
+  {
+   "version": "2.92.3",
+   "titulo": "Esquineros más fáciles de estirar",
+   "texto": ""
+  },
+  {
+   "version": "2.92.2",
+   "titulo": "El salpicadero se estira de las puntas en el 3D",
+   "texto": ""
+  },
+  {
+   "version": "2.92.1",
+   "titulo": "La actualización se instala sola al cerrar MC",
+   "texto": ""
+  },
+  {
+   "version": "2.92.0",
+   "titulo": "Salpicadero",
+   "texto": ""
+  },
+  {
+   "version": "2.91.3",
+   "titulo": "La banquina se despega de la pared en el 3D",
+   "texto": ""
+  },
+  {
+   "version": "2.91.2",
+   "titulo": "La banquina de cemento, suelta y con imán",
+   "texto": ""
+  },
+  {
+   "version": "2.91.1",
+   "titulo": "Banquina de cemento en «Obra»",
+   "texto": ""
+  },
+  {
+   "version": "2.91.0",
+   "titulo": "Bastidor de obra",
+   "texto": ""
+  },
+  {
+   "version": "2.90.7",
+   "titulo": "En «Relevar» los muebles quedan quietos",
+   "texto": ""
+  },
+  {
+   "version": "2.90.6",
+   "titulo": "«Repetidos» ya no marca las copias",
+   "texto": ""
+  },
+  {
+   "version": "2.90.5",
+   "titulo": "La baulera se imanta arriba del placard y del vestidor",
+   "texto": ""
+  },
+  {
+   "version": "2.90.4",
+   "titulo": "Sin cubiertero en placares y vestidores",
+   "texto": ""
+  },
+  {
+   "version": "2.90.3",
+   "titulo": "Fuera pegar de Excel, importar archivo y escribir a mano",
+   "texto": ""
+  },
+  {
+   "version": "2.90.2",
+   "titulo": "Fuera «Foto render»",
+   "texto": ""
+  }
+ ]
+}
