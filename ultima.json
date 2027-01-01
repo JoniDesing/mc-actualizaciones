@@ -1,0 +1,134 @@
+{
+ "version": "2.107.0",
+ "fecha": "2027-01-01",
+ "archivo": "mc-2.107.0.asar.gz",
+ "tam": 22531574,
+ "sha256": "052f81902190c632df0d198aa0b1cf0fb9f2b94700765fe4624f5f907947a777",
+ "novedades": [
+  {
+   "version": "2.107.0",
+   "titulo": "Inicio con el logo a lo largo",
+   "texto": ""
+  },
+  {
+   "version": "2.106.0",
+   "titulo": "Planos de armado por pasos, para el taller",
+   "texto": ""
+  },
+  {
+   "version": "2.105.0",
+   "titulo": "«Rellenar»: la bacha va donde está el agua, y cada mueble dice por qué está ahí",
+   "texto": ""
+  },
+  {
+   "version": "2.104.1",
+   "titulo": "Arriba de la cocina: 150 para el extractor y alacena de 2 puertas",
+   "texto": ""
+  },
+  {
+   "version": "2.104.0",
+   "titulo": "«Rellenar» llena con muebles: arriba de la cocina y sin tapajuntas",
+   "texto": ""
+  },
+  {
+   "version": "2.103.0",
+   "titulo": "El porta heladera sigue a la heladera, y lo chico se lo lleva el mueble de al lado",
+   "texto": ""
+  },
+  {
+   "version": "2.102.0",
+   "titulo": "El ajuste siempre en las puntas, y la heladera con 2 cm por lado y 4 cm arriba",
+   "texto": ""
+  },
+  {
+   "version": "2.101.1",
+   "titulo": "Prueba con cocina y heladera: el ajuste al lado del porta heladera",
+   "texto": ""
+  },
+  {
+   "version": "2.101.0",
+   "titulo": "5 mm a los costados de la cocina y un ajuste por tramo",
+   "texto": ""
+  },
+  {
+   "version": "2.100.0",
+   "titulo": "18 mm con un ajuste, y «Rellenar» siempre deja ajustes",
+   "texto": ""
+  },
+  {
+   "version": "2.99.0",
+   "titulo": "Aviso de muebles justos",
+   "texto": ""
+  },
+  {
+   "version": "2.98.0",
+   "titulo": "Exportar a Unreal / Twinmotion",
+   "texto": ""
+  },
+  {
+   "version": "2.97.0",
+   "titulo": "«Armar un mueble acá»: clic derecho en la pared",
+   "texto": ""
+  },
+  {
+   "version": "2.96.2",
+   "titulo": "Tablet: «Imprimir plano» del plano de corte",
+   "texto": ""
+  },
+  {
+   "version": "2.96.1",
+   "titulo": "Tablet: los planos PDF grandes ya se guardan",
+   "texto": ""
+  },
+  {
+   "version": "2.96.0",
+   "titulo": "Puertas en el vestidor (de abrir, basculantes y rebatibles)",
+   "texto": ""
+  },
+  {
+   "version": "2.95.4",
+   "titulo": "Tablet: la actualización sola ya no se corta («read error ssl»)",
+   "texto": ""
+  },
+  {
+   "version": "2.95.3",
+   "titulo": "Vanitory: elegir pistones y puerta que abre para abajo",
+   "texto": ""
+  },
+  {
+   "version": "2.95.2",
+   "titulo": "Vanitory con gola: el cajón ya no roza",
+   "texto": ""
+  },
+  {
+   "version": "2.95.1",
+   "titulo": "Vanitory con gola: el frente de arriba ya no sale más chico",
+   "texto": ""
+  },
+  {
+   "version": "2.95.0",
+   "titulo": "Vanitory a medida, con gola y con tirador",
+   "texto": ""
+  },
+  {
+   "version": "2.94.0",
+   "titulo": "Esquinero en L: el travesaño largo pasa al ala A",
+   "texto": ""
+  },
+  {
+   "version": "2.93.0",
+   "titulo": "Bisagras y correderas que se ven como las de verdad",
+   "texto": ""
+  },
+  {
+   "version": "2.92.6",
+   "titulo": "Pasar un mueble a otra pared con el click derecho",
+   "texto": ""
+  },
+  {
+   "version": "2.92.5",
+   "titulo": "El puntero para estirar el esquinero, igual que en los demás",
+   "texto": ""
+  }
+ ]
+}
